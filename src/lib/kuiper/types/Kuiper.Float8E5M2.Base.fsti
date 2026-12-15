@@ -46,6 +46,7 @@ val of_literal : string -> t
 
 val kind : t -> fkind
 val is_zero : t -> GTot bool
+let bits (x : t) : GTot int = UInt8.v (to_bits x)
 
 val largest : t
 val infinity : t
